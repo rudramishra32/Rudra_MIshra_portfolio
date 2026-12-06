@@ -81,7 +81,7 @@ Currently, I'm strengthening my programming foundations, exploring AI technologi
 
 ---
 
-### 4. 🌾 Yield Predictor
+### 4. 🌾 Yieldpredictor
 **Agricultural Yield Prediction Web Application**
 
 **Goal:** Develop a web-based calculator that predicts crop yield based on input data and information provided through Excel datasets.
