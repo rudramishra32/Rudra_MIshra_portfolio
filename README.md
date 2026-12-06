@@ -92,7 +92,7 @@ Currently, I'm strengthening my programming foundations, exploring AI technologi
 - Analysing agricultural data.
 - Generating yield predictions through a web interface.
 
-🔗 [View Project](https://github.com/rudramishra32/yeildpredictor)
+🔗 [View Project](https://github.com/rudramishra32/yieldpredictor)
 
 ---
 
