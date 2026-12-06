@@ -112,7 +112,7 @@ I'm continuously exploring opportunities to understand industry workflows and ga
 
 Don Bosco Institute of Technology, Kurla, Mumbai
 
-University of Mumbai | Second Year
+University of Mumbai | Second Year IT Student 
 
 ---
 
